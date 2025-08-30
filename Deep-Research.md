@@ -1,8 +1,6 @@
-# Deep Research
+# Composefs
 
-## Composefs
-
-## How is it different from ostree(libostree)?
+# How is it different from ostree(libostree)?
 
 - (Contents)
 
